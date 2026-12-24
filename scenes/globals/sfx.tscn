@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cakyldyasdfp0"]
+
+[ext_resource type="AudioStream" uid="uid://oqa4gvnfgj6o" path="res://assets/sfx/paddle_hit.wav" id="1_4u0im"]
+[ext_resource type="Script" uid="uid://cg7u5oetlk3en" path="res://scripts/globals/sfx.gd" id="1_g4ugh"]
+[ext_resource type="AudioStream" uid="uid://btgnwiuosqu27" path="res://assets/sfx/wall_hit.wav" id="2_3b1dl"]
+[ext_resource type="AudioStream" uid="uid://bc238hvigm6ly" path="res://assets/sfx/ball_lost.wav" id="2_wbsoo"]
+[ext_resource type="AudioStream" uid="uid://babayeji62pxg" path="res://assets/sfx/death.wav" id="3_kysc4"]
+[ext_resource type="AudioStream" uid="uid://riibo7segiuo" path="res://assets/sfx/brick_hit.wav" id="3_wbsoo"]
+
+[node name="Sfx" type="Node" unique_id=1657337019]
+script = ExtResource("1_g4ugh")
+
+[node name="BallLost" type="AudioStreamPlayer" parent="." unique_id=1296499915]
+unique_name_in_owner = true
+stream = ExtResource("2_wbsoo")
+
+[node name="BrickHit" type="AudioStreamPlayer" parent="." unique_id=426046034]
+unique_name_in_owner = true
+stream = ExtResource("3_wbsoo")
+
+[node name="Death" type="AudioStreamPlayer" parent="." unique_id=372461537]
+unique_name_in_owner = true
+stream = ExtResource("3_kysc4")
+
+[node name="PaddleHit" type="AudioStreamPlayer" parent="." unique_id=1214417222]
+unique_name_in_owner = true
+stream = ExtResource("1_4u0im")
+
+[node name="WallHit" type="AudioStreamPlayer" parent="." unique_id=661728984]
+unique_name_in_owner = true
+stream = ExtResource("2_3b1dl")

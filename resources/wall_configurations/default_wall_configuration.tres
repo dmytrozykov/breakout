@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WallConfiguration" format=3 uid="uid://cw72k2wnxt7ib"]
+
+[ext_resource type="Script" uid="uid://csy8gu75v630b" path="res://scripts/resources/brick_tier.gd" id="1_15stp"]
+[ext_resource type="Resource" uid="uid://byseg34kjgrwx" path="res://resources/brick_tiers/top_brick_tier.tres" id="2_lnoao"]
+[ext_resource type="Script" uid="uid://ct53jeshteb3n" path="res://scripts/resources/wall_configuration.gd" id="2_w5fa1"]
+[ext_resource type="Resource" uid="uid://ctscsr4l53y8l" path="res://resources/brick_tiers/upper_brick_tier.tres" id="3_58w7i"]
+[ext_resource type="Resource" uid="uid://cqx08t235urxf" path="res://resources/brick_tiers/lower_brick_tier.tres" id="4_qmxbc"]
+[ext_resource type="Resource" uid="uid://32ltm6k4eulo" path="res://resources/brick_tiers/bottom_brick_tier.tres" id="5_lnoao"]
+
+[resource]
+script = ExtResource("2_w5fa1")
+layout = Dictionary[ExtResource("1_15stp"), int]({
+ExtResource("2_lnoao"): 2,
+ExtResource("3_58w7i"): 2,
+ExtResource("4_qmxbc"): 2,
+ExtResource("5_lnoao"): 2
+})
+metadata/_custom_type_script = "uid://ct53jeshteb3n"

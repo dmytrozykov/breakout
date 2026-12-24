@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# IDE
+.vscode/
+
+.DS_Store
+
+*.tmp

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cr74cl7ysf6g3"]
+
+[ext_resource type="Script" uid="uid://cg0csmshuhpy6" path="res://scripts/globals/settings.gd" id="1_es4n0"]
+[ext_resource type="Script" uid="uid://sc1yinbpqk4j" path="res://scripts/resources/difficulty.gd" id="2_gis3k"]
+[ext_resource type="Resource" uid="uid://bvlxpks2q4cxv" path="res://resources/difficulties/easy_difficulty.tres" id="3_83j8s"]
+[ext_resource type="Resource" uid="uid://dsymuqb5wfp8h" path="res://resources/difficulties/normal_difficulty.tres" id="4_gjs24"]
+[ext_resource type="Resource" uid="uid://c6cl23lxw5usq" path="res://resources/difficulties/hard_difficulty.tres" id="5_am25x"]
+
+[node name="Settings" type="Node" unique_id=814986867]
+script = ExtResource("1_es4n0")
+difficulties = Array[ExtResource("2_gis3k")]([ExtResource("3_83j8s"), ExtResource("4_gjs24"), ExtResource("5_am25x")])

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dughj3ox21kgw"]
+
+[ext_resource type="Theme" uid="uid://xbrr4wwjw610" path="res://resources/themes/default_theme.tres" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://djnto1w236q7d" path="res://scripts/ui/main_menu.gd" id="2_ekxnf"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=109901347]
+script = ExtResource("2_ekxnf")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1617830503]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15686275, 0, 0.42352942, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1316416994]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_l6cm7")
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer" unique_id=1548229734]
+layout_mode = 2
+theme = ExtResource("1_l6cm7")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/CenterContainer" unique_id=1691435952]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=2105875729]
+layout_mode = 2
+text = "BREAKOUT"
+
+[node name="Buttons" type="VBoxContainer" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=1932278900]
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer/Buttons" unique_id=1706094624]
+layout_mode = 2
+text = "Play
+"
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer/Buttons" unique_id=407132577]
+layout_mode = 2
+text = "Settings"
+
+[node name="ExitButton" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer/Buttons" unique_id=1222514815]
+layout_mode = 2
+text = "Exit
+"
+
+[node name="VersionLabel" type="Label" parent="MarginContainer" unique_id=2056887849]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 14
+text = "1.0.0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[connection signal="pressed" from="MarginContainer/CenterContainer/VBoxContainer/Buttons/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MarginContainer/CenterContainer/VBoxContainer/Buttons/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MarginContainer/CenterContainer/VBoxContainer/Buttons/ExitButton" to="." method="_on_exit_button_pressed"]

@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dg27ls23vpbds"]
+
+[ext_resource type="Theme" uid="uid://xbrr4wwjw610" path="res://resources/themes/default_theme.tres" id="1_n87rw"]
+[ext_resource type="Script" uid="uid://b4dul2vaph7uv" path="res://scripts/ui/pause_menu.gd" id="2_myx47"]
+
+[node name="PauseMenu" type="Control" unique_id=208010072]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_n87rw")
+script = ExtResource("2_myx47")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=2002751598]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=91278232]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="PanelContainer/MarginContainer" unique_id=53037776]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/CenterContainer" unique_id=255839704]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="PausedLabel" type="Label" parent="PanelContainer/MarginContainer/CenterContainer/VBoxContainer" unique_id=2095331529]
+layout_mode = 2
+text = "Paused"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="PanelContainer/MarginContainer/CenterContainer/VBoxContainer" unique_id=911148572]
+layout_mode = 2
+
+[node name="ResumeButton" type="Button" parent="PanelContainer/MarginContainer/CenterContainer/VBoxContainer/Buttons" unique_id=1616565208]
+layout_mode = 2
+text = "Resume"
+
+[node name="MainMenuButton" type="Button" parent="PanelContainer/MarginContainer/CenterContainer/VBoxContainer/Buttons" unique_id=1740695793]
+layout_mode = 2
+text = "Main Menu"
+
+[connection signal="pressed" from="PanelContainer/MarginContainer/CenterContainer/VBoxContainer/Buttons/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/CenterContainer/VBoxContainer/Buttons/MainMenuButton" to="." method="_on_main_menu_button_pressed"]

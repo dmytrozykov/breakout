@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="BrickTier" format=3 uid="uid://ctscsr4l53y8l"]
+
+[ext_resource type="Script" uid="uid://csy8gu75v630b" path="res://scripts/resources/brick_tier.gd" id="1_h5mgw"]
+
+[resource]
+script = ExtResource("1_h5mgw")
+color = Color(1, 0.4862745, 0, 1)
+score = 5
+metadata/_custom_type_script = "uid://csy8gu75v630b"

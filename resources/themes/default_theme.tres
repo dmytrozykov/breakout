@@ -1,0 +1,17 @@
+[gd_resource type="Theme" format=3 uid="uid://xbrr4wwjw610"]
+
+[ext_resource type="StyleBox" uid="uid://c6vnxptnndphu" path="res://resources/styles/style_box_flat.tres" id="1_0k5xl"]
+[ext_resource type="FontFile" uid="uid://by3vmntsf5cjc" path="res://assets/fonts/PressStart2P-Regular.ttf" id="1_1ymaj"]
+
+[resource]
+default_font = ExtResource("1_1ymaj")
+default_font_size = 32
+Button/font_sizes/font_size = 16
+MarginContainer/constants/margin_bottom = 16
+MarginContainer/constants/margin_left = 16
+MarginContainer/constants/margin_right = 16
+MarginContainer/constants/margin_top = 16
+OptionButton/font_sizes/font_size = 16
+PanelContainer/styles/panel = ExtResource("1_0k5xl")
+PopupMenu/font_sizes/font_size = 16
+PopupMenu/styles/panel = ExtResource("1_0k5xl")

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Difficulty" format=3 uid="uid://bvlxpks2q4cxv"]
+
+[ext_resource type="Script" uid="uid://sc1yinbpqk4j" path="res://scripts/resources/difficulty.gd" id="1_tt6sj"]
+[ext_resource type="Script" uid="uid://csy8gu75v630b" path="res://scripts/resources/brick_tier.gd" id="2_w11mf"]
+[ext_resource type="Resource" uid="uid://ctscsr4l53y8l" path="res://resources/brick_tiers/upper_brick_tier.tres" id="3_78qrn"]
+[ext_resource type="Resource" uid="uid://byseg34kjgrwx" path="res://resources/brick_tiers/top_brick_tier.tres" id="4_tt6sj"]
+
+[resource]
+script = ExtResource("1_tt6sj")
+name = "Easy"
+start_lives = 4
+start_ball_speed = 130
+speed_increase = 40
+tier_triggers = Array[ExtResource("2_w11mf")]([ExtResource("3_78qrn"), ExtResource("4_tt6sj")])
+metadata/_custom_type_script = "uid://sc1yinbpqk4j"

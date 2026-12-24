@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dnem3td1orrhv"]
+
+[ext_resource type="Script" uid="uid://cuu2fvil52wpq" path="res://scripts/globals/scene_registry.gd" id="1_6kk53"]
+[ext_resource type="PackedScene" uid="uid://dughj3ox21kgw" path="res://scenes/ui/main_menu.tscn" id="2_44cb6"]
+[ext_resource type="PackedScene" uid="uid://xbllvpcajkjh" path="res://scenes/ui/settings_menu.tscn" id="3_4rlvi"]
+[ext_resource type="PackedScene" uid="uid://dqqdmismi0wka" path="res://scenes/main.tscn" id="4_ynxgd"]
+
+[node name="SceneRegistry" type="Node" unique_id=895724878]
+script = ExtResource("1_6kk53")
+main_menu_scene = ExtResource("2_44cb6")
+settings_menu_scene = ExtResource("3_4rlvi")
+main_scene = ExtResource("4_ynxgd")

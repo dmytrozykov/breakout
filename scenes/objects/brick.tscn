@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://be6m7brci0ic2"]
+
+[ext_resource type="Script" uid="uid://ya0u16aqk7l6" path="res://scripts/objects/brick.gd" id="1_5l4w1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jurt7"]
+size = Vector2(30, 16)
+
+[node name="Brick" type="StaticBody2D" unique_id=1773202448]
+script = ExtResource("1_5l4w1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=402713377]
+unique_name_in_owner = true
+offset_right = 30.0
+offset_bottom = 16.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2095032671]
+position = Vector2(15, 8)
+shape = SubResource("RectangleShape2D_jurt7")
